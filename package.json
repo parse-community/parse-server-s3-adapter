@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@mongodb-js/mongodb-runner": "8.4.3",
+    "@mongodb-js/mongodb-runner": "8.8.8",
     "@semantic-release/changelog": "6.0.3",
     "@semantic-release/commit-analyzer": "13.0.1",
     "@semantic-release/git": "11.0.1",
